@@ -1,0 +1,1 @@
+# crud_geometric_figure_25
